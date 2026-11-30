@@ -2,8 +2,6 @@
 
 <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mir Sultan-blue" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-SulaimanS11-black" />
 
-🌐 **Personal Website:** [sulaiman.codes](https://sulaiman.codes)
-
 ---
 
 ## 👨‍🎓 Education 🎓
