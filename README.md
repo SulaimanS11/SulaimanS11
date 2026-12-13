@@ -89,7 +89,6 @@ AI & Quantum Computing · Game Dev 🎮 · Robotics & Hardware 🤖 · Circuit D
 - ✉️ **Email:** [sult2271@mylaurier.ca](mailto:sult2271@mylaurier.ca)  
 - 🔗 **LinkedIn:** [linkedin.com/in/mirssultan](https://www.linkedin.com/in/mirssultan/)  
 - 🐙 **GitHub:** [github.com/SulaimanS11](https://github.com/SulaimanS11)  
-- 🌐 **Website:** [sulaiman.codes](https://sulaiman.codes)
 
 Thank you for visiting my GitHub profile! I’m always open to collaborating on exciting projects. 😊  
 
